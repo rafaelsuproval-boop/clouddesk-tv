@@ -1,0 +1,10 @@
+{
+  "name": "clouddesk-tv",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Universal browser-based desktop shell for Smart TVs",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.21.2" }
+}
