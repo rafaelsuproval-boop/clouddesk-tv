@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="theme-color" content="#101a30">
+  <title>CloudDesk TV</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="desktop" id="desktop">
+    <div class="wallpaper-glow"></div>
+    <section class="desktop-icons" aria-label="Aplicaciones">
+      <button class="desktop-icon" data-app="files"><span class="icon">📁</span><span>Archivos</span></button>
+      <button class="desktop-icon" data-app="notes"><span class="icon">📝</span><span>Bloc de notas</span></button>
+      <button class="desktop-icon" data-app="terminal"><span class="icon">⌨️</span><span>Terminal</span></button>
+      <button class="desktop-icon" data-app="connect"><span class="icon">☁️</span><span>Cloud PC</span></button>
+    </section>
+
+    <section class="welcome" id="welcome">
+      <div class="eyebrow">TU ESCRITORIO EN LA NUBE</div>
+      <h1>CloudDesk <span>TV</span></h1>
+      <p>Un escritorio web para tu televisor, portátil, tablet o móvil.</p>
+      <button class="primary" id="openStart">Abrir menú de inicio</button>
+      <small>Versión inicial · Interfaz de demostración</small>
+    </section>
+
+    <section class="window hidden" id="appWindow" aria-live="polite">
+      <header class="window-title">
+        <span id="windowTitle">Aplicación</span>
+        <button id="closeWindow" aria-label="Cerrar">✕</button>
+      </header>
+      <div class="window-content" id="windowContent"></div>
+    </section>
+
+    <nav class="taskbar">
+      <button class="start-button" id="startButton" aria-label="Inicio">▦</button>
+      <div class="task-label">CloudDesk TV</div>
+      <div class="task-spacer"></div>
+      <div class="status">● Conectado</div>
+      <div class="clock" id="clock"></div>
+    </nav>
+
+    <section class="start-menu hidden" id="startMenu">
+      <div class="start-heading">Aplicaciones</div>
+      <div class="app-grid">
+        <button data-app="files"><span>📁</span>Archivos</button>
+        <button data-app="notes"><span>📝</span>Bloc de notas</button>
+        <button data-app="terminal"><span>⌨️</span>Terminal</button>
+        <button data-app="connect"><span>☁️</span>Cloud PC</button>
+        <button data-app="about"><span>⚙️</span>Acerca de</button>
+      </div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

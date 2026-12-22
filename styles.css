@@ -1,0 +1,54 @@
+:root { color-scheme: dark; font-family: "Segoe UI", Arial, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; overflow: hidden; background: #101a30; color: #f7f9ff; }
+button { color: inherit; font: inherit; cursor: pointer; }
+.desktop {
+  min-height: 100dvh; position: relative; overflow: hidden;
+  background: radial-gradient(ellipse at 68% 42%, #245a91 0, #172f57 34%, #101a30 75%);
+}
+.wallpaper-glow {
+  position: absolute; width: 65vw; height: 65vw; min-width: 420px; min-height: 420px;
+  left: 28%; top: 8%; border-radius: 50%;
+  background: radial-gradient(circle, #4a91d455, #2c70ad20 48%, transparent 70%);
+  pointer-events: none;
+}
+.desktop-icons { position: absolute; top: 22px; left: 22px; display: grid; gap: 12px; z-index: 1; }
+.desktop-icon { width: 92px; border: 0; background: transparent; display: grid; justify-items: center; gap: 5px; padding: 9px 5px; border-radius: 10px; font-size: 13px; }
+.desktop-icon:hover, .desktop-icon:focus-visible { background: #ffffff20; outline: 1px solid #ffffff55; }
+.icon { font-size: 30px; }
+.welcome { position: absolute; left: 50%; top: 46%; transform: translate(-50%,-50%); width: min(620px, 82vw); text-align: center; z-index: 1; }
+.eyebrow { letter-spacing: .22em; font-size: 11px; opacity: .7; }
+h1 { font-size: clamp(42px, 7vw, 76px); margin: 12px 0; letter-spacing: -.06em; }
+h1 span { color: #8bc7ff; }
+.welcome p { color: #d3e2f5; font-size: clamp(15px, 2vw, 19px); }
+.primary { border: 0; border-radius: 9px; background: #e8f3ff; color: #163251; padding: 13px 20px; margin: 16px 0; font-weight: 700; }
+.welcome small { display: block; opacity: .6; margin-top: 10px; }
+.taskbar { position: absolute; bottom: 0; height: 58px; width: 100%; display: flex; align-items: center; gap: 14px; padding: 0 18px; background: #091426cc; backdrop-filter: blur(18px); border-top: 1px solid #ffffff20; z-index: 5; }
+.start-button { border: 0; border-radius: 9px; width: 42px; height: 40px; background: #ffffff18; font-size: 25px; }
+.task-label { font-weight: 600; font-size: 14px; }
+.task-spacer { flex: 1; }
+.status { font-size: 12px; color: #a7efc1; }
+.clock { min-width: 74px; text-align: right; font-variant-numeric: tabular-nums; font-size: 13px; }
+.start-menu { position: absolute; z-index: 6; bottom: 70px; left: 18px; width: min(390px, calc(100vw - 36px)); padding: 22px; border: 1px solid #ffffff30; border-radius: 16px; background: #13243beF; box-shadow: 0 18px 60px #0008; backdrop-filter: blur(20px); }
+.start-heading { font-size: 18px; font-weight: 700; margin-bottom: 16px; }
+.app-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; }
+.app-grid button { display: grid; justify-items: center; gap: 8px; border: 0; background: #ffffff0d; padding: 14px 5px; border-radius: 10px; font-size: 12px; }
+.app-grid button:hover, .app-grid button:focus-visible { background: #ffffff25; outline: 1px solid #ffffff55; }
+.app-grid span { font-size: 25px; }
+.window { position: absolute; z-index: 4; left: 50%; top: 48%; transform: translate(-50%,-50%); width: min(680px, 88vw); min-height: 260px; max-height: 68vh; overflow: auto; border: 1px solid #ffffff50; border-radius: 13px; background: #f4f7fb; color: #18263a; box-shadow: 0 22px 70px #0008; }
+.window-title { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; background: #e7edf5; font-weight: 700; }
+.window-title button { border: 0; background: transparent; color: #26364b; padding: 5px 9px; border-radius: 5px; }
+.window-title button:hover { background: #d5deea; }
+.window-content { padding: 20px; line-height: 1.55; }
+.window-content code, .terminal-box { background: #101a30; color: #c8f7d2; border-radius: 8px; padding: 12px; display: block; overflow-wrap: anywhere; }
+.window-content textarea { width: 100%; min-height: 180px; border: 1px solid #b9c5d5; border-radius: 8px; padding: 12px; font: inherit; color: #18263a; }
+.hidden { display: none !important; }
+@media (max-width: 600px) {
+  .desktop-icons { top: 10px; left: 8px; gap: 3px; }
+  .desktop-icon { width: 76px; font-size: 11px; }
+  .icon { font-size: 25px; }
+  .welcome { top: 48%; }
+  .taskbar { height: 54px; padding: 0 10px; gap: 9px; }
+  .status { display: none; }
+  .app-grid { grid-template-columns: repeat(2, 1fr); }
+}
