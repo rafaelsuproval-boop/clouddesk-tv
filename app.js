@@ -10,12 +10,21 @@ function toggleMenu(force) {
 function openApp(name) {
   toggleMenu(false);
   win.classList.remove("hidden");
+if (name === "files") {
+  title.textContent = "Escritorio Linux";
+  content.innerHTML = `
+    <div style="padding:25px;text-align:center">
+      <h2>Conectar con Ubuntu</h2>
+      <p>El escritorio remoto está protegido.</p>
+      <a href="https://sturdy-space-invention-4q979w9j7jjj279g4-8080.app.github.dev/vnc.html"
+         target="_blank"
+         style="display:inline-block;padding:15px 25px;background:#0078d4;color:white;border-radius:8px;text-decoration:none">
+         ABRIR ESCRITORIO UBUNTU
+      </a>
+    </div>`;
+  return;
+}
 
-  if (name === "files") {
-    title.textContent = "Escritorio Linux";
-    content.innerHTML = '<iframe src="https://sturdy-space-invention-4q979w9j7jjj279g4-6080.app.github.dev/vnc.html" style="width:100%;height:75vh;border:0"></iframe>';
-    return;
-  }
 
   const apps = {
     notes: ["Bloc de notas", "<textarea placeholder='Escribe aquí tus notas...'></textarea>"],
