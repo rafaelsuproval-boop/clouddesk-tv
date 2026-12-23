@@ -1,0 +1,4 @@
+{
+  "name": "CloudDesk TV",
+  "postStartCommand": "bash /workspaces/clouddesk-tv/start-desktop.sh"
+}
