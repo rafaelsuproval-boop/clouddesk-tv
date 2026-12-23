@@ -1,4 +1,5 @@
 {
   "name": "CloudDesk TV",
-  "postStartCommand": "bash /workspaces/clouddesk-tv/start-desktop.sh"
+  "postStartCommand": "bash /workspaces/clouddesk-tv/start-desktop.sh",
+  "postAttachCommand": "bash /workspaces/clouddesk-tv/start-desktop.sh"
 }

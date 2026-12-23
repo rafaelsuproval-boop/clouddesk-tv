@@ -21,3 +21,7 @@ if ! pgrep -f 'websockify.*6080' >/dev/null; then
 fi
 
 sudo service nginx start
+
+if ! pgrep -x firefox >/dev/null; then
+  nohup env DISPLAY=:1 /opt/firefox/firefox --no-remote >/tmp/firefox.log 2>&1 </dev/null &
+fi
